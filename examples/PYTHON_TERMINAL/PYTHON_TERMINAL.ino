@@ -17,8 +17,11 @@ void loop()
     float value;
 
     value = sensor.getLatestValue();
-    
-    // 输出纯数字，每次一行
+    unsigned long t = millis();
+
+    // 输出时间戳，加数据
+    Serial.print(t);
+    Serial.print(",");
     Serial.println(value, 6);
 
     delay(10);
